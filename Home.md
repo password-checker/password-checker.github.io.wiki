@@ -24,7 +24,7 @@ You want to check the password "secret".
 
 Or:
 
-You can clone the repositories and provide the hashes yourself. That's 30 GB of data (w/o .git folder).
+You can clone the repositories and provide the hashes yourself. That's 32 GB of data (w/o .git folder).
 
 Or:
 
